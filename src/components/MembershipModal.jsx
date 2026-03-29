@@ -20,6 +20,10 @@ function MembershipModal({ isOpen, onClose }) {
             className="glass-panel relative w-full max-w-md rounded-[1.5rem] p-4 shadow-glow sm:rounded-[2rem] sm:p-6"
             onClick={(event) => event.stopPropagation()}
           >
+            <div className="absolute left-4 top-0 -translate-y-1/2 rounded-full bg-gradient-to-r from-neon to-ember px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-white shadow-glow sm:left-6">
+              33% Off Yearly Membership
+            </div>
+
             <button
               type="button"
               onClick={onClose}

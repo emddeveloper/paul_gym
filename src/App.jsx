@@ -62,7 +62,7 @@ function App() {
         <ContactSection />
       </main>
       <Footer />
-      <StickyJoinButton onOpenModal={() => setIsMembershipOpen(true)} />
+      <StickyJoinButton />
       <MembershipModal
         isOpen={isMembershipOpen}
         onClose={() => setIsMembershipOpen(false)}
