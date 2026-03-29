@@ -19,7 +19,7 @@ import gymImage09 from "../public/pr9h869f01wimxo-myyd0op24c.jpeg";
 
 export const brandLogo = paulLogo;
 export const heroBackgroundImage = gymImage08;
-export const aboutFeatureImage = gymImage06;
+export const aboutFeatureImage = gymImage02;
 export const transformationBeforeImage = gymImage03;
 export const transformationAfterImage = gymImage07;
 
